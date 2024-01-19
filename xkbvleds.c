@@ -344,7 +344,7 @@ main(int argc, char *argv[])
             char buf[12];
             ArgList list;
 
-            sprintf(buf, "led%d", i + 1);
+            snprintf(buf, sizeof(buf), "led%d", i + 1);
             if (n & bit)
                 list = onArgs;
             else
