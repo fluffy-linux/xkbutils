@@ -86,7 +86,6 @@ main(int argc, char *argv[])
         }
     }
 
-    uSetErrorFile(NullString);
     toplevel = XtOpenApplication(&app_con, "XkbWatch",
                                  options, XtNumber(options), &argc, argv,
                                  fallback_resources,

@@ -215,7 +215,6 @@ main(int argc, char *argv[])
         NULL
     };
 
-    uSetErrorFile(NullString);
     bzero(leds, XkbNumIndicators * sizeof(Widget));
     toplevel = XtOpenApplication(&app_con, "XkbLEDPanel", NULL, 0, &argc, argv,
                                  fallback_resources,
