@@ -39,6 +39,7 @@
 #include	<X11/Xfuncs.h>
 #include 	<stdarg.h>
 #include	<stddef.h>
+#include	<strings.h>
 
 _XFUNCPROTOBEGIN
 
@@ -65,12 +66,7 @@ extern void uInternalError(const char *s, ...) _X_ATTRIBUTE_PRINTF(1,2);
 /***====================================================================***/
 
 #define	uStrCaseEqual(s1,s2)	(uStrCaseCmp(s1,s2)==0)
-#ifdef HAVE_STRCASECMP
 #define	uStrCaseCmp(s1,s2)	(strcasecmp(s1,s2))
-#else
-extern int uStrCaseCmp(const char *   /* s1 */,
-                       const char *   /* s2 */);
-#endif
 
 /***====================================================================***/
 
