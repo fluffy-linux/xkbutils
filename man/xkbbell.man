@@ -20,7 +20,7 @@
 .\" DEALINGS IN THE SOFTWARE.
 .TH xkbbell  __appmansuffix__ __xorgversion__
 .SH NAME
-xkbbell - XKB extension user utility
+xkbbell \- generate X Keyboard Extension bell events
 .SH SYNOPSIS
 .B xkbbell
 [-display <dpy>]

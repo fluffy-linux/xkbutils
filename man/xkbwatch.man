@@ -20,7 +20,7 @@
 .\" DEALINGS IN THE SOFTWARE.
 .TH xkbwatch __appmansuffix__ __xorgversion__
 .SH NAME
-xkbwatch - XKB extension user utility
+xkbwatch \- report state changes using the X Keyboard Extension
 .SH DESCRIPTION
 This program reports changes in the fundamental components of the XKB keyboard
 state plus the effective compatibility state.

@@ -20,7 +20,7 @@
 .\" DEALINGS IN THE SOFTWARE.
 .TH xkbvleds __appmansuffix__ __xorgversion__
 .SH NAME
-xkbvleds \- XKB extension user utility
+xkbvleds \- display X Keyboard Extension LED state in a window
 .SH SYNOPSIS
 .B xkbvleds
 [\-indpy <name>]
