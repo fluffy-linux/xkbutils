@@ -65,6 +65,10 @@ extern void uInternalError(const char *s, ...) _X_ATTRIBUTE_PRINTF(1,2);
 
 /***====================================================================***/
 
+#if defined(_MSC_VER)
+#define strcasecmp _stricmp
+#endif
+
 #define	uStrCaseEqual(s1,s2)	(uStrCaseCmp(s1,s2)==0)
 #define	uStrCaseCmp(s1,s2)	(strcasecmp(s1,s2))
 
