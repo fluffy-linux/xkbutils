@@ -59,7 +59,7 @@ static Bool useUnion = True;
 /***====================================================================***/
 
 static void
-usage(char *program)
+usage(const char *program)
 {
     uInformation("Usage: %s <options>\n", program);
     uInformation("Legal options include the usual X toolkit options plus:\n"
@@ -115,11 +115,13 @@ parseArgs(int argc, char *argv[])
         else if (uStrCaseEqual(argv[i], "-intersection")) {
             useUnion = False;
         }
-        else if (uStrCaseEqual(argv[i], "-help")) {
+        else if (uStrCaseEqual(argv[i], "-help") ||
+                 (strcmp(argv[i], "--help") == 0)) {
             usage(argv[0]);
             exit(0);
         }
-        else if (uStrCaseEqual(argv[i], "-version")) {
+        else if (uStrCaseEqual(argv[i], "-version") ||
+                 (strcmp(argv[i], "--version") == 0)) {
             printf("xkbvleds (%s) %s\n", PACKAGE_NAME, PACKAGE_VERSION);
             exit(0);
         }

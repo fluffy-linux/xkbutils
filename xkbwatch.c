@@ -85,12 +85,18 @@ main(int argc, char *argv[])
         "    -help       Print usage message and exit\n"
         "    -version    Print version and exit\n";
 
-    for (i = 1; i < argc; i++) {
-        if (strcmp(argv[i], "-help") == 0) {
+    /* Handle args that don't require opening a display */
+    for (int a = 1; a < argc; a++) {
+        const char *argn = argv[a];
+        /* accept single or double dash for -help & -version */
+        if (argn[0] == '-' && argn[1] == '-') {
+            argn++;
+        }
+        if (strcmp(argn, "-help") == 0) {
             fputs(usage, stdout);
             exit(EXIT_SUCCESS);
         }
-        if (strcmp(argv[i], "-version") == 0) {
+        if (strcmp(argn, "-version") == 0) {
             printf("xkbwatch (%s) %s\n", PACKAGE_NAME, PACKAGE_VERSION);
             exit(EXIT_SUCCESS);
         }

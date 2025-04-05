@@ -65,10 +65,12 @@ parseArgs(int argc, char *argv[])
             }
         }
         else if ((strcmp(argv[i], "-help") == 0) ||
+                 (strcmp(argv[i], "--help") == 0) ||
                  (strcmp(argv[i], "-usage") == 0)) {
             return 0;
         }
-        else if (strcmp(argv[i], "-version") == 0) {
+        else if ((strcmp(argv[i], "-version") == 0) ||
+                 (strcmp(argv[i], "--version")) == 0) {
             printf("xkbbell (%s) %s\n", PACKAGE_NAME, PACKAGE_VERSION);
             exit(0);
         }
