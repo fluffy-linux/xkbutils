@@ -1,4 +1,4 @@
-.\" Copyright (c) 2008, Oracle and/or its affiliates.
+.\" Copyright (c) 2008, 2025, Oracle and/or its affiliates.
 .\"
 .\" Permission is hereby granted, free of charge, to any person obtaining a
 .\" copy of this software and associated documentation files (the "Software"),
@@ -22,30 +22,24 @@
 .SH NAME
 xkbbell \- generate X Keyboard Extension bell events
 .SH SYNOPSIS
-.B xkbbell
-[-display <dpy>]
-[-synch]
-[-dev <id>]
-[-force]
-[-nobeep]
-[-bf <id>]
-[-kf <id>]
-[-v <volume>]
-[-w <id>]
-[-help|-version]
+.nf
+\fBxkbbell\fP [\fB\-display\fP \fIdpy\fP] [\fB\-synch\fP] [\fB-dev\fP \fIid\fP] \
+[\fB\-force\fP] [\fB\-nobeep\fP]
+    [\fB\-bf\fP \fIid\fP] [\fB-kf\fP \fIid\fP] [\fB-v\fP \fIvolume\fP] [\fB\-w\fP \fIid\fP] [\fB\-help\fP|\fB\-version\fP]
+.fi
 .SH DESCRIPTION
 user utility
 .SH OPTIONS
 .PP
 .TP 8
-.B \-display <dpy>
+.B \-display \fIdpy\fP
 specifies which display to use
 .TP 8
 .B \-synch
 turns on synchronization
 .PP
 .TP 8
-.B \-dev <id>
+.B \-dev \fIid\fP
 specifies which device to use
 .PP
 .TP 8
@@ -57,19 +51,19 @@ force audible bell
 suppress server bell, event only
 .PP
 .TP 8
-.B \-bf <id>
+.B \-bf \fIid\fP
 specifies which bell feedback to use
 .PP
 .TP 8
-.B \-kf <id>
+.B \-kf \fIid\fP
 specifies which keyboard feedback to use
 .PP
 .TP 8
-.B \-v <volume>
+.B \-v \fIvolume\fP
 specifies which volume to use
 .PP
 .TP 8
-.B \-w <id>
+.B \-w \fIid\fP
 specifies which  window to use
 .PP
 .TP 8
@@ -80,5 +74,5 @@ print list of options and exit
 .B \-version
 print program version and exit
 .PP
-If neither device nor feedback are specified, xkbbell uses the default values
-for the core keyboard device.
+If neither device nor feedback are specified,
+xkbbell uses the default values for the core keyboard device.
