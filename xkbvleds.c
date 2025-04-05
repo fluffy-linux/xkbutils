@@ -139,7 +139,11 @@ parseArgs(int argc, char *argv[])
                 which = &wantReal;
             else if (uStrCaseEqual(&argv[i][1], "virtual"))
                 which = &wantVirtual;
-            if (which != NULL) {
+            if (which == NULL) {
+                fprintf(stderr, "Unrecognized argument: %s\n", argv[i]);
+                return 0;
+            }
+            else {
                 if (*which != DONT_CARE) {
                     uWarning("Multiple settings for [+-]%s\n", &argv[i][1]);
                     uAction("Using %c%s, ignoring %c%s\n",

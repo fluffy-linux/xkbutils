@@ -146,6 +146,10 @@ parseArgs(int argc, char *argv[])
                 return 0;
             }
         }
+        else if (argv[i][0] == '-') {
+            fprintf(stderr, "Unrecognized argument: %s\n", argv[i]);
+            return 0;
+        }
         else {
             if (i < argc - 1) {
                 fprintf(stderr, "Bell name must be the last argument\n");

@@ -78,6 +78,11 @@ main(int argc, char *argv[])
         "*Box*vSpace: 1",
         NULL
     };
+    static const char * const usage =
+        "Usage: xkbwatch [-options ...]\n"
+        "\n"
+        "where options include all standard toolkit options plus:\n"
+        "    -version    Print version and exit\n";
 
     for (i = 1; i < argc; i++) {
         if (strcmp(argv[i], "-version") == 0) {
@@ -94,6 +99,16 @@ main(int argc, char *argv[])
         uFatalError("Couldn't create application top level\n");
         exit(1);
     }
+    if (argc > 1) {
+        fputs("Unrecognized argument(s):", stderr);
+        for (int a = 1; a < argc; a++) {
+            fprintf(stderr, " %s", argv[a]);
+        }
+        fputs("\n\n", stderr);
+        fputs(usage, stderr);
+        exit(EXIT_FAILURE);
+    }
+
     inDpy = outDpy = XtDisplay(toplevel);
     if (inDpy) {
         int i1, mn, mj;
