@@ -82,12 +82,17 @@ main(int argc, char *argv[])
         "Usage: xkbwatch [-options ...]\n"
         "\n"
         "where options include all standard toolkit options plus:\n"
+        "    -help       Print usage message and exit\n"
         "    -version    Print version and exit\n";
 
     for (i = 1; i < argc; i++) {
+        if (strcmp(argv[i], "-help") == 0) {
+            fputs(usage, stdout);
+            exit(EXIT_SUCCESS);
+        }
         if (strcmp(argv[i], "-version") == 0) {
             printf("xkbwatch (%s) %s\n", PACKAGE_NAME, PACKAGE_VERSION);
-            exit(0);
+            exit(EXIT_SUCCESS);
         }
     }
 
