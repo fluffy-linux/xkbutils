@@ -18,7 +18,7 @@
 .\" LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 .\" FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 .\" DEALINGS IN THE SOFTWARE.
-.TH xkbvleds __appmansuffix__ __xorgversion__
+.TH XKBVLEDS __appmansuffix__ 2024-05-31 __xorgversion__
 .SH NAME
 xkbvleds \- display X Keyboard Extension LED state in a window
 .SH SYNOPSIS
