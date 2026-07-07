@@ -25,7 +25,7 @@
 project(
   'xkbutils',
   'c',
-  version: '1.0.6',
+  version: '1.0.7',
   license: 'HPND-sell-variant AND HPND-DEC AND MIT',
   license_files: 'COPYING',
   meson_version: '>= 1.1.0',
